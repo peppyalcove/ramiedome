@@ -10,13 +10,6 @@ void is_prime() {
     (void)prime;
 }
 
-void leading_zeros() {
-    unsigned int n = 0b000101u;
-    int zeros = 0;
-    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
-    (void)zeros;
-}
-
 void merge_text() {
     std::string a = "quiet";
     std::string b = "stone";
@@ -24,24 +17,14 @@ void merge_text() {
     (void)joined;
 }
 
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}
-
 extern "C" int golden_hollow();
-extern "C" void amber_crescent();
-extern "C" void subtle_ember();
-extern "C" void amber_cove();
+extern "C" void bright_delta();
+extern "C" void hidden_ember();
 
 int main() {
     is_prime();
-    leading_zeros();
     merge_text();
-    max_of_two();
-    amber_crescent();
-    subtle_ember();
-    amber_cove();
+    bright_delta();
+    hidden_ember();
     return golden_hollow();
 }
